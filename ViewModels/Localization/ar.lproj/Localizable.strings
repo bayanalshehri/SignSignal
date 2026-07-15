@@ -1,0 +1,45 @@
+/* 
+  Localizable.strings
+  Map
+
+  Created by Norah Khalid on 13/12/2025.
+  
+*/
+"Record noise level" = "سجل مستوى الصوت";
+"Recording…" = "جاري التسجيل...";
+"Result" = "النتيجة";
+"Save" = "حفظ";
+"Record at least 15 seconds" = "سجل ١٥ ثانية على الاقل";
+"Quiet noise volume" = "مستوى الصوت هادئ" ;
+"Very Quiet noise volume" = "مستوى الصوت هادئ جدًا" ;
+"Normal noise volume" = "مستوى الصوت طبيعي";
+"Loud noise volume" = "مستوى الصوت عالي";
+"Very Loud noise volume" = "مستوى الصوت عالي جدًا";
+"Where does most of the noise come from?" = "ما هو مصدر الضوضاء؟";
+"Leave a comment!" = "اترك تعليقًا!";
+"How crowded is the place?" = "ما مدى ازدحام المكان؟";
+"Which floor are you on?" = "في أي طابق تتواجد الآن؟";
+"take me there" = "خذني إلى الموقع";
+"Filter & Sort" = "التصفية والتصنيف";
+"Sort By" = "ترتيب حسب";
+"Sort Option" = "خيارات التصفية";
+"Customization" = "تخصيص";
+"Show only Favorites" = "الاماكن المفضلة فقط";
+"Search" = "ابحث";
+"Near me" = "بالقرب مني";
+"Loading…" = "جاري التحميل...";
+"No places found." = "لم يتم العثور على مكان";
+"No address available" = "لا يوجد عنوان";
+"Quite" = "هادئ";
+"Normal" = "عادي";
+"Noisy" = "مزعج";
+"Low" = "منخفض";
+"High" = "عالي";
+"post" = "نشر";
+"Closest to Furthest" = "الاقرب اولًا";
+"Low Volume to Highest" = "مستوى الصوت الاقل اولًا";
+"Outside" = "خارجي" ;
+"Music" = "موسيقى";
+"Machine" = "اجهزة";
+"People" = "اشخاص";
+"Examples: cars, construction, traffic" = "مثال: سيارات، اعمال بناء، ازدحام مروري";

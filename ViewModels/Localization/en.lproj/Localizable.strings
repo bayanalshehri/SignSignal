@@ -1,0 +1,43 @@
+/*
+  Localizable.strings
+  Map
+
+  Created by Norah Khalid on 13/12/2025.
+  
+*/
+"Record noise level" = "Record noise level";
+"Recording…" = "Recording…";
+"Save" = "Save";
+"Record at least 15 seconds" = "Record at least 15 seconds";
+"Quiet noise volume" = "Quiet noise volume";
+"Very Quiet noise volume" = "Very Quiet noise volume";
+"Normal noise volume" = "Normal noise volume";
+"Loud noise volume" = "Loud noise volume";
+"Where does most of the noise come from?" = "Where does most of the noise come from?";
+"Leave a comment!" = "Leave a comment!";
+"How crowded is the place?" = "How crowded is the place?";
+"Which floor are you on?" = "Which floor are you on?";
+"take me there" = "take me there";
+"Sort By" = "Sort By";
+"Sort Option" = "Sort Option";
+"Result"= "Result";
+"Customization" = "Customization";
+"Show only Favorites" = "Show only Favorites";
+"Search" = "Search";
+"Near me" = "Near me";
+"Loading…" = "Loading…";
+"No places found." = "No places found.";
+"No address available" = "No address available";
+"Quite" = "Quite" ;
+"Normal" = "Normal";
+"Noisy" = "Noisy";
+"Low" = "Low";
+"High" = "High";
+"post" = "post";
+"Closest to Furthest" = "Closest to Furthest";
+"Low Volume to Highest" = "Low Volume to Highest";
+"Outside" = "Outside";
+"Music" = "Music";
+"Machine" = "Machine";
+"People" = "People";
+"Examples: cars, construction, traffic" = "Examples: cars, construction, traffic";
